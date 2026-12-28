@@ -1,0 +1,255 @@
+import { DrinkMenu, MenuCategory, MenuItem, NavLinks, RestaurantInfo } from "@/types/taqueria"
+
+export const restaurantData: RestaurantInfo[] = [
+    {
+        name: "Jaliciense Taqueria",
+        address: "13429 E Hwy 88 Lockeford, CA 95237",
+        phone: "(209) 904-0053",
+        days: "Mon-Sun",
+        hours: "9:00 am - 11:00 pm"
+    }
+]
+
+export const navData: NavLinks[] = [
+    {
+        name: "Home",
+        href: "/"
+    },
+    {
+        name: "Menu",
+        href: "/menu"
+    },
+    {
+        name: "Contact",
+        href: "/contact"
+    }
+]
+
+export const menuData: MenuCategory[] = [
+    {
+        id: 1,
+        name: "Food",
+        items: [
+            {
+                id: 1,
+                name: "Tacos",
+                description: "Double corn tortilla, onion, cilantro, lime.",
+                price: 3,
+                image: "/04-tacos.jpg",
+                favorite: true
+            },
+            {
+                id: 2, 
+                name: "Tortas",
+                description: "Toasted bolillo, beans, avocado, jalapeno.",
+                price: 12,
+                image: "/02-torta.jpg",
+                favorite: true
+            },
+            {
+                id: 3,
+                name: "Burritos",
+                description: "Rice, beans, carne, salsa roja.",
+                price: 12,
+                image: "/03-burrito.jpg",
+                favorite: true
+            },
+            {
+                id: 4,
+                name: "Super Nachos",
+                description: "Asada, melted queso, crema, pico.",
+                price: 14,
+                image: "/o.jpg",
+                favorite: true
+            },
+            {
+                id: 5,
+                name: "Quesadillas",
+                description: "Flour tortilla, Oaxaca cheese, your carne.",
+                price: 11,
+            },
+            {
+                id: 6,
+                name: "Nachos",
+                description: "Chips, queso, beans, jalapenos.",
+                price: 10,
+                image: "/01-carne-asada-fries.jpg"
+            },
+            {
+                id: 7,
+                name: "Sopes",
+                description: "Thick masa base, beans, carne, crema, queso fresco.",
+                price: 4.50,
+            },
+            {
+                id: 8,
+                name: "Pupusas",
+                description: "Stuffed masa cakes with curtido and salsa.",
+                price: 4,
+            },
+            {
+                id: 9,
+                name: "Tamales",
+                description: "Chicken or pork. $36 a dozen.",
+                price: 3.50,
+            }
+        ]
+    },
+    {
+        id: 2,
+        name: "Carne",
+        items: [
+            {
+                id: 1,
+                name: "Asada",
+                description: "Grilled, chopped steak"
+            },
+            {
+                id: 2,
+                name: "Al Pastor",
+                description: "Marinated pork off the trompo"
+            },
+            {
+                id: 3,
+                name: "Pollo",
+                description: "Grilled chicken"
+            },
+            {
+                id: 4,
+                name: "Cabeza",
+                description: "Slow-steamed beef"
+            },
+            {
+                id: 5,
+                name: "Lengua",
+                description: "Tender braised tongue",
+                extraCharge: 1
+            },
+            {
+                id: 6,
+                name: "Tripa",
+                description: "Crispy tripe"
+            },
+            {
+                id: 7,
+                name: "Chorizo",
+                description: "Spiced pork sausage"
+            },
+            {
+                id: 8,
+                name: "Sesos",
+                description: "Traditional soft",
+                extraCharge: 1
+            },
+            {
+                id: 9,
+                name: "Birria",
+                description: "Stewed beef, consome",
+                extraCharge: 1
+            }
+        ]
+    }
+]
+
+export const drinkData: DrinkMenu[] = [
+    {
+        id: 3,
+        name: "Drinks",
+        categories: [
+            {
+                name: "Sodas",
+                items: [
+                    {
+                        id: 1,
+                        name: "Coca-Cola",
+                        sizes: [
+                            {
+                                size: "can",
+                                price: 2.5
+                            },
+                            {
+                                size: "bottle",
+                                price: 3.5
+                            }
+                        ]
+                    },
+                    {
+                        id: 2,
+                        name: "Sidral Mundet",
+                        sizes: [
+                            {
+                                size: "can",
+                                price: 2.5
+                            },
+                            {
+                                size: "bottle",
+                                price: 3.5
+                            }
+                        ]
+                    },
+                    {
+                        id: 3,
+                        name: "Fanta",
+                        sizes: [
+                            {
+                                size: "can",
+                                price: 2.5
+                            },
+                            {
+                                size: "bottle",
+                                price: 3.5
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                name: "Aguas Frescas",
+                items: [
+                    {
+                        id: 1,
+                        name: "Horchata",
+                        sizes: [
+                            {
+                                size: "med",
+                                price: 4
+                            },
+                            {
+                                size: "lg",
+                                price: 6
+                            }
+                        ]
+                    },
+                    {
+                        id: 2,
+                        name: "Jamaica",
+                        sizes: [
+                            {
+                                size: "med",
+                                price: 4
+                            },
+                            {
+                                size: "lg",
+                                price: 6
+                            }
+                        ]
+                    },
+                    {
+                        id: 3,
+                        name: "Tamarindo",
+                        sizes: [
+                            {
+                                size: "med",
+                                price: 4
+                            },
+                            {
+                                size: "lg",
+                                price: 6
+                            }
+                        ]
+                    },
+                ]
+            }
+        ]
+    }
+]
