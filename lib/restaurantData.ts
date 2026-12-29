@@ -1,14 +1,13 @@
 import { DrinkMenu, MenuCategory, MenuItem, NavLinks, RestaurantInfo } from "@/types/taqueria"
 
-export const restaurantData: RestaurantInfo[] = [
-    {
+export const restaurantData: RestaurantInfo = {
         name: "Jaliciense Taqueria",
         address: "13429 E Hwy 88 Lockeford, CA 95237",
         phone: "(209) 904-0053",
         days: "Mon-Sun",
         hours: "9:00 am - 11:00 pm"
-    }
-]
+}
+
 
 export const navData: NavLinks[] = [
     {
