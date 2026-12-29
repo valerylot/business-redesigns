@@ -1,0 +1,74 @@
+import { NavLinks, RestaurantInfo } from "@/types/taqueria";
+import { navData, restaurantData } from "@/lib/restaurantData";
+import Image from "next/image";
+import Link from "next/link";
+import { Button } from "./ui/button";
+import { Sheet, SheetContent, SheetClose, SheetTrigger } from "./ui/sheet";
+import { Menu } from "lucide-react";
+
+const NavBar = () => {
+    return (
+
+        <nav className="w-full bg-ink">
+            <div className="flex items-center justify-between px-4 md:px-10">
+
+                {/* Logo */}
+                <Link href="/">
+                    <Image
+                        src="/Container(1).png"
+                        alt="Jaliciense Taqueria Logo"
+                        width={200}
+                        height={100}
+                    />
+                </Link>
+
+                {/* Desktop Nav */}
+                <div className="hidden md:flex gap-8 lg:gap-10">
+                    {navData.map((link) => (
+                        <Link
+                            key={link.href}
+                            href={link.href}
+                            className="text-white font-geist-sans hover:underline hover:text-sol font-bold"
+                        >
+                            {link.name.toUpperCase()}
+                        </Link>
+                    ))}
+                </div>
+
+                {/* Desktop Contact Info */}
+                <div className="hidden lg:flex gap-8 items-center text-white">
+                    <p className="text-muted-ink font-sans">{restaurantData.address}</p>
+                    <Button className="bg-chile text-white rounded-2xl p-4">Call {restaurantData.phone}</Button>
+
+                </div>
+
+                {/* Mobile Hamburger Menu */}
+                <div className="md:hidden">
+                    <Sheet>
+                        <SheetTrigger>
+                            <Button variant="ghost" size="icon" aria-label="Open navigation menu">
+                                <Menu className="text-white" />
+                            </Button>
+                        </SheetTrigger>
+
+                        <SheetContent side="right" className="bg-ink text-white">
+                            <div className="flex flex-col gap-6 mt-10">
+                                {navData.map((link) => (
+                                    <SheetClose key={link.href}>
+                                        <Link href={link.href} className="font-geist-sans font-bold text-xl">
+                                            {link.name.toUpperCase()}
+                                        </Link>
+                                    </SheetClose>
+                                ))}
+                            </div>
+                        </SheetContent>
+                    </Sheet>
+                </div>
+
+            </div>
+        </nav>
+
+    )
+}
+
+export default NavBar
