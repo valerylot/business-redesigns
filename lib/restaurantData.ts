@@ -34,6 +34,7 @@ export const menuData: MenuCategory[] = [
                 name: "Tacos",
                 description: "Double corn tortilla, onion, cilantro, lime.",
                 price: 3,
+                priceUnit: "ea",
                 image: "/04-tacos.jpg",
                 favorite: true
             },
@@ -79,18 +80,21 @@ export const menuData: MenuCategory[] = [
                 name: "Sopes",
                 description: "Thick masa base, beans, carne, crema, queso fresco.",
                 price: 4.50,
+                priceUnit: "ea"
             },
             {
                 id: 8,
                 name: "Pupusas",
                 description: "Stuffed masa cakes with curtido and salsa.",
                 price: 4,
+                priceUnit: "ea"
             },
             {
                 id: 9,
                 name: "Tamales",
                 description: "Chicken or pork. $36 a dozen.",
                 price: 3.50,
+                priceUnit: "ea"
             }
         ]
     },
@@ -164,11 +168,11 @@ export const drinkData: DrinkMenu[] = [
                         sizes: [
                             {
                                 size: "can",
-                                price: 2.5
+                                price: 2.50
                             },
                             {
                                 size: "bottle",
-                                price: 3.5
+                                price: 3.50
                             }
                         ]
                     },
@@ -178,11 +182,11 @@ export const drinkData: DrinkMenu[] = [
                         sizes: [
                             {
                                 size: "can",
-                                price: 2.5
+                                price: 2.50
                             },
                             {
                                 size: "bottle",
-                                price: 3.5
+                                price: 3.50
                             }
                         ]
                     },
@@ -192,11 +196,11 @@ export const drinkData: DrinkMenu[] = [
                         sizes: [
                             {
                                 size: "can",
-                                price: 2.5
+                                price: 2.50
                             },
                             {
                                 size: "bottle",
-                                price: 3.5
+                                price: 3.50
                             }
                         ]
                     }
