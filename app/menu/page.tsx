@@ -1,25 +1,29 @@
-import NavBar from '@/components/NavBar'
-import React from 'react'
+import DrinkSection from '@/components/DrinkSection'
+import MenuHero from '@/components/MenuHero'
+import MenuSection from '@/components/MenuSection'
+import MenuTabs from '@/components/MenuTabs'
+import { drinkData, menuData } from '@/lib/restaurantData'
 
 const page = () => {
   return (
-    <main>
+    <main className="bg-cream">
+        <MenuHero />
+        <MenuTabs />
 
-      <section>
-        <h1>Menu</h1>
-      </section>
+      {menuData.map((category) => (
+        <MenuSection
+          key={category.id}
+          category={category}
+        />
+      ))}
 
-      <section>
-        <h2>Food</h2>
-      </section>
+      {drinkData.map((drink) => (
+        <DrinkSection
+          key={drink.id}
+          drink={drink}
+        />
+      ))}
 
-      <section>
-        <h2>Carne</h2>
-      </section>
-
-      <section>
-        <h2>Drinks</h2>
-      </section>
 
     </main>
   )

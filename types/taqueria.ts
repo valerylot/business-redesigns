@@ -19,6 +19,7 @@ export interface MenuItem{
     name: string;
     description?: string;
     price?: number;
+    priceUnit?: string;
     image?: string;
     sizes?: DrinkSize[];
     favorite?: boolean;

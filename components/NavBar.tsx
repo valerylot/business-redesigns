@@ -9,8 +9,8 @@ import { Menu } from "lucide-react";
 const NavBar = () => {
     return (
 
-        <nav className="w-full bg-ink">
-            <div className="flex items-center justify-between px-4 md:px-10">
+        <nav className="sticky top-0 z-50 w-full bg-ink">
+            <div className="flex items-center justify-between px-4 md:px-20">
 
                 {/* Logo */}
                 <Link href="/">
@@ -19,6 +19,7 @@ const NavBar = () => {
                         alt="Jaliciense Taqueria Logo"
                         width={200}
                         height={100}
+                        className="w-40 md:w-50"
                     />
                 </Link>
 
@@ -38,17 +39,20 @@ const NavBar = () => {
                 {/* Desktop Contact Info */}
                 <div className="hidden lg:flex gap-8 items-center text-white">
                     <p className="text-muted-ink font-sans">{restaurantData.address}</p>
-                    <Button className="bg-chile text-white rounded-2xl p-4">Call {restaurantData.phone}</Button>
+                    <Button className="bg-chile hover:bg-chile-deep text-white rounded-2xl p-4">Call {restaurantData.phone}</Button>
 
                 </div>
 
                 {/* Mobile Hamburger Menu */}
                 <div className="md:hidden">
                     <Sheet>
-                        <SheetTrigger>
-                            <Button variant="ghost" size="icon" aria-label="Open navigation menu">
-                                <Menu className="text-white" />
-                            </Button>
+                        <SheetTrigger
+                            render={
+                                <Button variant="ghost" size="icon" aria-label="Open navigation menu">
+                                    <Menu className="text-white" />
+                                </Button>
+                            }
+                        >
                         </SheetTrigger>
 
                         <SheetContent side="right" className="bg-ink text-white">
