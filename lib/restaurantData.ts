@@ -1,8 +1,9 @@
-import { DrinkMenu, MenuCategory, MenuItem, NavLinks, RestaurantInfo } from "@/types/taqueria"
+import { ContactBottomInfo, ContactPageInfo, DrinkMenu, MenuCategory, MenuItem, NavLinks, RestaurantInfo } from "@/types/taqueria"
 
 export const restaurantData: RestaurantInfo = {
         name: "Jaliciense Taqueria",
         address: "13429 E Hwy 88",
+        city: "Lockeford",
         phone: "(209) 904-0053",
         days: "Mon-Sun",
         hours: "9:00 am - 11:00 pm"
@@ -254,5 +255,54 @@ export const drinkData: DrinkMenu[] = [
                 ]
             }
         ]
+    }
+]
+
+export const contactData: ContactPageInfo[] = [
+    {
+        id: 1,
+        label: "Open",
+        title: "Every Day",
+        description: "9:00 am - 11:00 pm",
+        image: "/Contact-Clock.png"
+    },
+    {
+        id: 2,
+        label: "Address",
+        title: "13429 E Hwy 88",
+        description: "Lockeford, CA 95237",
+        linkDesc: "Open in Google Maps",
+        href: "https://www.google.com/maps/place/13429+CA-88,+Lockeford,+CA+95237/@38.163036,-121.150958,17z/data=!3m1!4b1!4m6!3m5!1s0x809a9ded81d832a3:0xebf790863872564a!8m2!3d38.163036!4d-121.150958!16s%2Fg%2F11xd16kdds?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        image: "/Contact-Location.png"
+    },
+    {
+        id: 3,
+        label: "Phone",
+        title: "(209) 904-0053",
+        description: "Call ahead for big orders",
+        linkDesc: "Tap to call",
+        href: "tel:+12099040053",
+        image: "/Contact-Phone.png"
+    }
+]
+
+export const goodToKnowData: ContactBottomInfo[] = [
+    {
+        id: 1,
+        title: "Walk-Up Window",
+        description: "Order at the window or the sidewalk cart.",
+        altDesc: "Order at the window or the stainless cart on the sidewalk. Seating is limited."
+    },
+    {
+        id: 2,
+        title: "Tamales By The Dozen",
+        description: "Call a day ahead for dozens.",
+        altDesc: "Call a day ahead for dozens of chicken or pork tamales."
+    },
+    {
+        id: 3,
+        title: "Paying",
+        description: "Cash and card (confirm wth the restaurant).",
+        altDesc: "Cash and card accepted (confirm with the restaurant)."
     }
 ]

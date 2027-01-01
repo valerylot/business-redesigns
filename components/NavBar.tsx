@@ -1,4 +1,3 @@
-import { NavLinks, RestaurantInfo } from "@/types/taqueria";
 import { navData, restaurantData } from "@/lib/restaurantData";
 import Image from "next/image";
 import Link from "next/link";
@@ -38,8 +37,23 @@ const NavBar = () => {
 
                 {/* Desktop Contact Info */}
                 <div className="hidden lg:flex gap-8 items-center text-white">
-                    <p className="text-muted-ink font-sans">{restaurantData.address}</p>
-                    <Button className="bg-chile hover:bg-chile-deep text-white rounded-2xl p-4">Call {restaurantData.phone}</Button>
+                    <Image
+                        src="/Location-Icon.png"
+                        alt="image of location logo icon"
+                        width={20}
+                        height={20}
+                        className="-m-7"
+                    />
+                    <p className="text-muted-ink font-sans">{restaurantData.address}, {restaurantData.city}</p>
+                    <Button className="bg-chile hover:bg-chile-deep text-white rounded-2xl p-4">
+                        <Image
+                            src="/Phone-Icon.png"
+                            alt="image of phone logo icon"
+                            width={20}
+                            height={20}
+                        />
+                        Call {restaurantData.phone}
+                    </Button>
 
                 </div>
 
@@ -65,6 +79,7 @@ const NavBar = () => {
                                     </SheetClose>
                                 ))}
                             </div>
+
                         </SheetContent>
                     </Sheet>
                 </div>

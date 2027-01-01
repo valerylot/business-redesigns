@@ -1,6 +1,7 @@
 import { DrinkMenu } from "@/types/taqueria"
 import Image from "next/image";
 import { Button } from "./ui/button";
+import Link from "next/link";
 
 
 interface DrinkSectionProps {
@@ -63,6 +64,7 @@ const DrinkSection = ({ drink }: DrinkSectionProps) => {
                             src="/05-horchata.jpg"
                             alt="image of horchata"
                             fill
+                            sizes="(min-width: 768px) 400px, 200px"    
                             className="border border-black md:border-b-4 border-r-4 rounded-lg object-cover"
                         />
                     </div>
@@ -71,6 +73,7 @@ const DrinkSection = ({ drink }: DrinkSectionProps) => {
                             src="/04-tacos.jpg"
                             alt="image of tacos"
                             fill
+                            sizes="(min-width: 768px) 400px, 200px"   
                             className="border border-black md:border-b-4 border-r-4 rounded-lg object-cover"
                         />
                     </div>
@@ -79,6 +82,7 @@ const DrinkSection = ({ drink }: DrinkSectionProps) => {
                             src="/06-al-pastor.jpg"
                             alt="image of al pastor"
                             fill
+                            sizes="(min-width: 768px) 400px, 200px"
                             className="border border-black md:border-b-4 border-r-4 rounded-lg object-cover"
                         />
                     </div>
@@ -87,13 +91,25 @@ const DrinkSection = ({ drink }: DrinkSectionProps) => {
 
             <div className="bg-ink text-center pt-10 pb-15 flex flex-col items-center gap-3 md:flex-row md:justify-center md:gap-15">
                 <div className="flex flex-col md:flex-row md:gap-5">
-                    <p className="font-display text-white text-5xl">HUNGRY? IT'S</p>
-                    <p className="font-script text-sol text-6xl">Right Here</p>
+                    <p className="font-display text-white text-5xl md:text-7xl">HUNGRY? IT'S</p>
+                    <p className="font-script text-sol text-6xl md:text-7xl">Right Here</p>
                 </div>
 
                 <div className="flex flex-col gap-3 md:flex-row md:gap-5">
-                    <Button className="bg-chile hover:bg-chile-deep rounded-4xl w-70 p-5 border-black shadow-[4px_4px_0px_0px_var(--color-sol)]">Call (209)904-0053</Button>
+                    <Link href="tel:+12099040053">
+                    <Button className="bg-chile hover:bg-chile-deep rounded-4xl w-70 p-5 border-black shadow-[4px_4px_0px_0px_var(--color-sol)]">
+                      <Image
+                            src="/Phone-Icon.png"
+                            alt="image of phone logo icon"
+                            width={20}
+                            height={20}
+                        />                        
+                        Call (209)904-0053
+                    </Button>
+                    </Link>
+                    <Link href="https://www.google.com/maps/place/13429+CA-88,+Lockeford,+CA+95237/@38.163036,-121.150958,17z/data=!3m1!4b1!4m6!3m5!1s0x809a9ded81d832a3:0xebf790863872564a!8m2!3d38.163036!4d-121.150958!16s%2Fg%2F11xd16kdds?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D">
                     <Button className="hover:bg-muted-cream border-2 border-white rounded-4xl w-70 p-5 ">Get Directions</Button>
+                    </Link>
                 </div>
             </div>
         </section>
