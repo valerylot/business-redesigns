@@ -35,6 +35,7 @@ export interface MenuCategory{
 export interface RestaurantInfo{
     name: string;
     address: string;
+    city: string;
     phone: string;
     days: string;
     hours: string;
@@ -44,4 +45,21 @@ export interface RestaurantInfo{
 export interface NavLinks{
     name: string;
     href: string;
+}
+
+export interface ContactPageInfo{
+    id: number;
+    label: string;
+    title: string;
+    description: string;
+    linkDesc?: string;
+    href?: string;
+    image: string;
+}
+
+export interface ContactBottomInfo{
+    id: number;
+    title: string;
+    description: string;
+    altDesc: string;
 }

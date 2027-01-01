@@ -18,6 +18,7 @@ const MenuItemCard = ({ item }: MenuItemCardProps) => {
                         src={item.image}
                         alt={item.name}
                         fill
+                        sizes="(min-width: 768px) 400px, 200px"    
                         className="object-cover border border-black rounded-lg"
                     />
                 </section>
