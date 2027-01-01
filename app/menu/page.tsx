@@ -1,4 +1,5 @@
 import DrinkSection from '@/components/DrinkSection'
+import Footer from '@/components/Footer'
 import MenuHero from '@/components/MenuHero'
 import MenuSection from '@/components/MenuSection'
 import MenuTabs from '@/components/MenuTabs'
@@ -24,7 +25,7 @@ const page = () => {
         />
       ))}
 
-
+     <Footer></Footer>
     </main>
   )
 }
