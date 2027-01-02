@@ -32,7 +32,7 @@ const Footer = () => {
             <p className="text-sol font-bold text-sm">CONTACT US</p>
             <p className="text-white">{restaurantData.phone}</p>
             <p className="text-white">{restaurantData.address} <span><br className="hidden md:block"/>Lockeford, CA 95237</span></p>
-            <p className="text-sol font-bold underline">Get Directions</p>
+            <Link href="/contact"><p className="text-sol underline">Get Directions</p></Link>
           </div>
           <div className="flex justify-evenly md:flex-col md:text-left mr-12">
             <p className="text-sol font-bold hidden md:block">PAGES</p>
